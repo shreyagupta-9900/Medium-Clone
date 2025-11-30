@@ -1,0 +1,169 @@
+*{
+    margin: 0px;
+    padding: 0px;
+    text-decoration: none;
+    color: black;
+   font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+}
+
+header{
+    display: flex;
+    text-align: center;
+    align-items: center;
+    width: 100vw;
+    background-color: #ffffff;
+    height: 6vh;
+    gap: 20px;
+   position: sticky;
+
+
+}
+p{
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    font-size: 15px;
+}
+
+img{
+    height: 30px;
+    width: 30px;
+}
+
+button{
+    border: 1px;
+    gap: 20px ;
+}
+
+.headl{
+    padding-left: 900px;
+    gap: 10px;
+   
+}
+
+#imgpro{
+    border-radius: 14px;
+
+}
+
+.line{
+    padding-left: 8px;
+}
+
+
+
+input{
+    height: 4vh;
+    width: 15vw;
+    background-color: rgb(240, 245, 245);
+   border-radius: 19px;
+   font-size: 15px;
+   padding-left:15px;
+   border: 0.01px solid black;
+   
+    
+}
+
+main{
+    display: flex;
+}
+
+
+.hebutt {
+    width: 20vh;
+    border: 1px;
+    height: 4vh;
+    font-size: 15px;
+    background-color: #ffffff;
+
+}
+.hebutt:hover{
+    background-color: rgb(250, 234, 6);
+}
+
+#div1{
+    position: sticky;
+    width: 15vw;
+   background-color: #ffffff;
+    height: 95vh;
+    padding-top: 40px ;
+    padding-left: 10px ;
+    border: 0.01px solid rgba(0, 0, 0, 0.238);
+}
+
+#div2{
+    width: 50vw;
+    background-color: rgb(255, 255, 255);
+    height: 95vh;
+    padding-top: 40px ;
+    padding-left: 100px;
+    padding-right: 60px;
+    border: 0.01px solid rgba(0, 0, 0, 0.01);
+
+}
+
+#div3{
+    background-color: rgb(255, 255, 255);
+    width: 30vw;
+    height: 95vh;
+    position: sticky;
+    padding-top: 40px;
+    padding-left: 30px ;
+    
+    border: 0.01px solid rgba(0, 0, 0, 0.097);
+
+}
+
+.p2{
+    font-size: 3px;
+}
+.rebutt{
+    height: 4vh;
+    width: 9vw;
+   border-radius: 20px;
+   border: 1px;
+   background-color: rgb(235, 218, 234);
+}
+
+#imgsame{
+    height: 12vh;
+    width: 11vw;
+}
+
+#smallp{
+    font-size: 15px;
+}
+
+.section1{
+    padding-top: 10px;
+    font-size: 15px;
+    display: flex;
+    gap: 30px;
+    border: 10px;
+    border-radius: 10px;
+    text-align: center;
+    
+    background-color: rgb(212, 233, 233);
+
+}
+
+.section2{
+    background-color: #ffffff;
+    padding-top: 50px;
+    display: flex;
+    gap: 177px;
+
+}
+
+.section3{
+    display: flex;
+    gap: 80px;
+    background-color: #ffffff;
+    padding-top: 50px;
+}   
+
+.section4{
+    display: flex;
+    gap: 177px;
+    background-color: #ffffff;
+    padding-top: 50px;
+
+}
